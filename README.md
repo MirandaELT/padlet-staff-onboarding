@@ -2,7 +2,10 @@
 
 ## Getting Started with Padlet: Introducing a Learning Technology to Staff New to Digital Tools
 
-▶️ [Explore the example Padlet board](PASTE LINK HERE)
+▶️ Explore the example Padlet boards:
+- [Looking after yourself after a difficult day](PASTE LINK HERE)
+- [Communicating with families in the last days of life](PASTE LINK HERE)
+- [Sensitive conversations: what helps?](PASTE LINK HERE)
 
 ## Project Overview
 
