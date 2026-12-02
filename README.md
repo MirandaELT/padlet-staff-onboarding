@@ -3,9 +3,9 @@
 ## Getting Started with Padlet: Introducing a Learning Technology to Staff New to Digital Tools
 
 ▶️ Explore the example Padlet boards:
-- [Looking after yourself after a difficult day](PASTE LINK HERE)
-- [Communicating with families in the last days of life](PASTE LINK HERE)
-- [Sensitive conversations: what helps?](PASTE LINK HERE)
+- [Looking after yourself after a difficult day](https://padlet.com/mirandagrahamuk/looking-after-yourself-after-a-difficult-day-s025qld29fepcoifibi5?lang=en-GB)
+- [Communicating with families in the last days of life](https://padlet.com/mirandagrahamuk/communicating-with-families-in-the-last-days-of-life-s025qdmsg9p4jz8sviloE)
+- [Sensitive conversations: what helps?](https://padlet.com/mirandagrahamuk/sensitive-conversations-what-helps-s025qjwmwz9598jo7djk)
 
 ## Project Overview
 
