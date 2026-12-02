@@ -51,9 +51,9 @@ The slides and guide were also designed for accessibility, using preset layouts,
 
 ## Screenshots
 
-- Wellbeing board with a range of post types [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Looking%20after%20yourself.png) | [Open the live board](PASTE PADLET LINK)
-- Before, during and after columns board [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Communicating%20with%20families.png) | [Open the live board](PASTE PADLET LINK)
-- “Try it” board with example posts [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Sensitive%20conversations.png ) | [Open the live board](PASTE PADLET LINK)
+- Wellbeing board with a range of post types [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Looking%20after%20yourself.png) | [Open the live board](https://padlet.com/mirandagrahamuk/looking-after-yourself-after-a-difficult-day-s025qld29fepcoifibi5)
+- Before, during and after columns board [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Communicating%20with%20families.png) | [Open the live board](https://padlet.com/mirandagrahamuk/communicating-with-families-in-the-last-days-of-life-s025qdmsg9p4jz8svilo)
+- “Try it” board with example posts [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Sensitive%20conversations.png ) | [Open the live board](https://padlet.com/mirandagrahamuk/sensitive-conversations-what-helps-s025qjwmwz9598jo7djk)
 
 ## Tools Used
 
