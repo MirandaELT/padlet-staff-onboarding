@@ -46,7 +46,7 @@ The slides and guide were also designed for accessibility, using preset layouts,
 
 ## What’s Included
 
-- **Presentation slides** – Getting started with Padlet, with speaker notes [View PDF](PASTE LINK HERE)
+- **Presentation slides** – Getting started with Padlet, with speaker notes [View PDF](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Presentation%20-%20Getting%20started%20with%20Padlet%20with%20Notes.pdf)
 - **Quick-start guide** – an eight-step illustrated guide for facilitators setting up their first board [View PDF](PASTE LINK HERE)
 
 ## Screenshots
