@@ -51,9 +51,9 @@ The slides and guide were also designed for accessibility, using preset layouts,
 
 ## Screenshots
 
-- Wellbeing board with a range of post types [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Looking%20after%20yourself.png)
-- Before, during and after columns board [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Communicating%20with%20families.png)
-- “Try it” board with example posts [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Sensitive%20conversations.png )
+- Wellbeing board with a range of post types [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Looking%20after%20yourself.png) | [Open the live board](PASTE PADLET LINK)
+- Before, during and after columns board [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Communicating%20with%20families.png) | [Open the live board](PASTE PADLET LINK)
+- “Try it” board with example posts [View screenshot](https://github.com/MirandaELT/padlet-staff-onboarding/blob/main/Sensitive%20conversations.png ) | [Open the live board](PASTE PADLET LINK)
 
 ## Tools Used
 
